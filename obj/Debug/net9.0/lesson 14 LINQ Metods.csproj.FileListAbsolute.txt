@@ -1,0 +1,14 @@
+C:\Users\user\Desktop\SOFT CLUB\6.WebApi\lesson 14 LINQ Metods\bin\Debug\net9.0\lesson 14 LINQ Metods.exe
+C:\Users\user\Desktop\SOFT CLUB\6.WebApi\lesson 14 LINQ Metods\bin\Debug\net9.0\lesson 14 LINQ Metods.deps.json
+C:\Users\user\Desktop\SOFT CLUB\6.WebApi\lesson 14 LINQ Metods\bin\Debug\net9.0\lesson 14 LINQ Metods.runtimeconfig.json
+C:\Users\user\Desktop\SOFT CLUB\6.WebApi\lesson 14 LINQ Metods\bin\Debug\net9.0\lesson 14 LINQ Metods.dll
+C:\Users\user\Desktop\SOFT CLUB\6.WebApi\lesson 14 LINQ Metods\bin\Debug\net9.0\lesson 14 LINQ Metods.pdb
+C:\Users\user\Desktop\SOFT CLUB\6.WebApi\lesson 14 LINQ Metods\obj\Debug\net9.0\lesson 14 LINQ Metods.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\Desktop\SOFT CLUB\6.WebApi\lesson 14 LINQ Metods\obj\Debug\net9.0\lesson 14 LINQ Metods.AssemblyInfoInputs.cache
+C:\Users\user\Desktop\SOFT CLUB\6.WebApi\lesson 14 LINQ Metods\obj\Debug\net9.0\lesson 14 LINQ Metods.AssemblyInfo.cs
+C:\Users\user\Desktop\SOFT CLUB\6.WebApi\lesson 14 LINQ Metods\obj\Debug\net9.0\lesson 14 LINQ Metods.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\SOFT CLUB\6.WebApi\lesson 14 LINQ Metods\obj\Debug\net9.0\lesson 14 LINQ Metods.dll
+C:\Users\user\Desktop\SOFT CLUB\6.WebApi\lesson 14 LINQ Metods\obj\Debug\net9.0\refint\lesson 14 LINQ Metods.dll
+C:\Users\user\Desktop\SOFT CLUB\6.WebApi\lesson 14 LINQ Metods\obj\Debug\net9.0\lesson 14 LINQ Metods.pdb
+C:\Users\user\Desktop\SOFT CLUB\6.WebApi\lesson 14 LINQ Metods\obj\Debug\net9.0\lesson 14 LINQ Metods.genruntimeconfig.cache
+C:\Users\user\Desktop\SOFT CLUB\6.WebApi\lesson 14 LINQ Metods\obj\Debug\net9.0\ref\lesson 14 LINQ Metods.dll
